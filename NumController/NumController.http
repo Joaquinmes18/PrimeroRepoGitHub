@@ -1,0 +1,6 @@
+@NumController_HostAddress = http://localhost:5077
+
+GET {{NumController_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

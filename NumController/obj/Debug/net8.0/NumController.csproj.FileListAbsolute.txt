@@ -1,0 +1,7 @@
+C:\Users\joaqu\OneDrive\Documents\Progra\Tec Web\NumController\obj\Debug\net8.0\NumController.csproj.AssemblyReference.cache
+C:\Users\joaqu\OneDrive\Documents\Progra\Tec Web\NumController\obj\Debug\net8.0\NumController.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaqu\OneDrive\Documents\Progra\Tec Web\NumController\obj\Debug\net8.0\NumController.AssemblyInfoInputs.cache
+C:\Users\joaqu\OneDrive\Documents\Progra\Tec Web\NumController\obj\Debug\net8.0\NumController.AssemblyInfo.cs
+C:\Users\joaqu\OneDrive\Documents\Progra\Tec Web\NumController\obj\Debug\net8.0\NumController.csproj.CoreCompileInputs.cache
+C:\Users\joaqu\OneDrive\Documents\Progra\Tec Web\NumController\obj\Debug\net8.0\NumController.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\joaqu\OneDrive\Documents\Progra\Tec Web\NumController\obj\Debug\net8.0\NumController.MvcApplicationPartsAssemblyInfo.cache
